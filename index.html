@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapid Fire Anime Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="quiz-container">
+        <!-- Intro Screen -->
+        <div id="intro-screen">
+            <h1>Rapid Fire Anime Quiz</h1>
+            <div class="quiz-badge">Theme: Anime</div>
+            <p class="description">Test your anime knowledge across your favorite series! Can you answer them all before time runs out?</p>
+            <div class="instructions">
+                <h2>How to Play</h2>
+                <ul>
+                    <li><strong>16 Multiple Choice Questions</strong> from popular anime series</li>
+                    <li><strong>10 seconds</strong> to answer each question</li>
+                    <li>Each question shows which anime it's from</li>
+                    <li>Get instant feedback on right/wrong answers</li>
+                    <li>Your high score is saved in your browser</li>
+                </ul>
+            </div>
+            <button id="start-btn" class="start-btn">Start the Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="hidden">
+            <div class="quiz-header">
+                <div id="anime-category" class="anime-tag"></div>
+                <div id="progress-counter">Question 1 of 16</div>
+            </div>
+            <div id="question">Loading question...</div>
+            <div id="options"></div>
+            <div id="timer">Time: 10s</div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="hidden">
+            <h1>Quiz Result</h1>
+            <div id="score-badge" class="score-badge"></div>
+            <div class="score-details">
+                <p id="final-score">Your Score: <span id="score-value">0</span> / <span id="total-questions">16</span></p>
+                <p id="accuracy">Accuracy: <span id="accuracy-value">0%</span></p>
+                <span id="performance-message" class="performance"></span>
+            </div>
+            <div class="stats-section">
+                <div class="stat-item correct-stat">
+                    <span class="stat-pointer">✓</span>
+                    <span class="stat-number" id="correct-count">0</span>
+                    <span class="stat-label">Correct</span>
+                </div>
+                <div class="stat-item incorrect-stat">
+                    <span class="stat-pointer">✗</span>
+                    <span class="stat-number" id="incorrect-count">0</span>
+                    <span class="stat-label">Incorrect</span>
+                </div>
+                <div class="stat-item unanswered-stat">
+                    <span class="stat-pointer">⏳</span>
+                    <span class="stat-number" id="unanswered-count">0</span>
+                    <span class="stat-label">Unanswered</span>
+                </div>
+            </div>
+            <div class="high-score-section">
+                <p>High Score: <span id="high-score-value">0</span></p>
+                <p id="high-score-message"></p>
+            </div>
+            <button id="restart-btn" class="restart-btn">Play Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
